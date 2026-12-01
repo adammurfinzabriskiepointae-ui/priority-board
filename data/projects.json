@@ -579,10 +579,10 @@
     "status": "in_progress",
     "rank": 4,
     "top": true,
-    "topOrder": 4,
+    "topOrder": 2,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-01T11:14:54.564Z",
+    "updatedAt": "2026-12-01T11:14:58.000Z",
     "source": "brief-form"
   },
   {
@@ -682,9 +682,9 @@
     "rank": 3,
     "notes": "",
     "createdAt": "2026-11-18T14:53:43.010Z",
-    "updatedAt": "2026-12-01T11:14:54.542Z",
+    "updatedAt": "2026-12-01T11:14:57.966Z",
     "top": true,
-    "topOrder": 2
+    "topOrder": 1
   },
   {
     "id": "bmwnn5mbiltge3",
@@ -846,6 +846,8 @@
     "rank": 1,
     "notes": "",
     "createdAt": "2026-12-01T11:14:51.123Z",
-    "updatedAt": "2026-12-01T11:14:54.482Z"
+    "updatedAt": "2026-12-01T11:14:58.037Z",
+    "top": true,
+    "topOrder": 3
   }
 ]
