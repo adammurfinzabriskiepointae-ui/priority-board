@@ -809,5 +809,23 @@
     "createdAt": "2026-11-26T07:30:21.476Z",
     "updatedAt": "2026-11-27T06:03:43.515Z",
     "source": "brief-form"
+  },
+  {
+    "id": "pmx4gd4bj1v7fv",
+    "title": "Video adjustment",
+    "dept": "OTHER",
+    "kind": "",
+    "usage": "",
+    "spec": "",
+    "name": "",
+    "email": "",
+    "deadline": "2026-12-01",
+    "brief": "hello, since our rules of cashback had changed, can you please slightly update those video: instead of 10% use 20% cashback",
+    "assets": "",
+    "status": "queued",
+    "rank": 5,
+    "notes": "",
+    "createdAt": "2026-12-01T08:46:17.887Z",
+    "updatedAt": "2026-12-01T08:46:17.887Z"
   }
 ]
