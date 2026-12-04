@@ -577,12 +577,12 @@
     "brief": "link with outfits https://drive.google.com/drive/folders/1q2VvopWS8RhcG53XQghe0arPAT9JVEVE?usp=drive_link\nmoodboard: https://dropmefiles.com/KUEht\\",
     "assets": "",
     "status": "in_progress",
-    "rank": 4,
+    "rank": 3,
     "top": true,
     "topOrder": 3,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-01T11:15:00.351Z",
+    "updatedAt": "2026-12-04T08:54:02.747Z",
     "source": "brief-form"
   },
   {
@@ -598,10 +598,10 @@
     "brief": "Top line: a single brand guide that tells anyone producing imagery (photographers, stylists, retouchers, ecommerce, store anyone ) exactly how a shoot should look, so output is consistent across channels and needs fewer rounds of feedback.\n\nWhat goes into it\n\nBrand look: positioning, mood, keywords, and on-brand vs. off-brand examples\nVisual style: lighting, colour and grade, camera angles, composition\nPeople: casting, styling, posing, rules for kids and teens\nProduct and locations: how product is shown, plus sets, props and backdrops\nShot lists: required shots per use case (e-com, editorial, campaign, video, banners)\nPost-production: retouching level, export specs, file naming, delivery\nProcess: briefing template, approval stages, usage rights and legal\nAI imagery: where it’s allowed, perspective and camera rules, review checklist, labelling\n\nWhat to define first\n\nScope: which brands, markets and channels\nUsers: who will actually work from the guide\nFormat: short PDF, living page, or checklist pack\nReference images: 20-30 on-brand and off-brand examples\nOwnership: who writes it, signs it off, and keeps it updated\nSuccess measure: e.g. fewer reshoots, faster approvals",
     "assets": "",
     "status": "in_progress",
-    "rank": 5,
+    "rank": 4,
     "notes": "",
     "createdAt": "2026-11-10T08:53:51.180Z",
-    "updatedAt": "2026-12-01T11:14:54.584Z"
+    "updatedAt": "2026-12-04T08:54:02.768Z"
   },
   {
     "id": "bmwbwavony6e5j",
@@ -679,10 +679,10 @@
     "brief": "AI holiday cosmetics for Gloria Glow (10 SKUs). Client deck: \"AI holiday cosmetics fin\".\n\nDELIVERABLES\n• 02 Statics — one per product type (8): shiny silver/pink bg, drips, holiday party mood\n• 03 Grinch — 085 gold liner · video · needs IP OK\n• 04 Drip bottle — 131 bronze · video (2 shots) + static · READY TO START\n• 05 Santa climbers — 226 lip gloss ×5 · video\n• 06 Snow swap (Chanel ref) — 280 mascara ×3 · video + static\n• 07 Blue light (Dior ref) — 2 products TBC · video\n• 08 Tree cutout — 5 products · video\n• 09 Ornament — hero product TBC · video\n• 10 Illustrated animation — 083 / 085 / 226 / 084, baby goat end · video\n\nNEED FROM CLIENT\n• Final approver + feedback turnaround\n• Formats, video lengths, deadline\n• Slide 7: which 2 products · Slide 9: hero product · Statics: confirm 8 types + colours\n• GJ Glow logo (vector), 083 shade names, end-card / on-screen copy (EN/RU), music\n• Legal OK on Grinch + Dior / Chanel homages\n\nSTATUS (25 Nov)\n• 02 Statics: GPT Image 2.6 chosen. Lip gloss 226 explored in 3 directions (A glitter, B floating ribbon, C pour & drip) on the Figma \"Choose a direction\" panel. BD1 + BD2 drip shots added to client deck (slide 3). One shade per product picked and uploaded for the other 7. WAITING: client picks direction + background, then roll out to all 8.\n• 04, 06, 08: renders on board, waiting for client approval\n• 07 Blue light: BL1–BL6 + end cards EC1/EC2 on board, waiting for approval\n• Open with client: 05 end card, 07 stars, 10 text, 09 hero product\n• Casting: with Dzera (model shots wait for approved faces)\n\nDeadline 15 Dec is a placeholder — client deadline TBC.",
     "assets": "Figma board: https://www.figma.com/design/hivZRob3FvIEHDf7iNibfZ\nClient deck: https://docs.google.com/presentation/d/16FAO2MAWdSJeSKo-7t0QtCNtaaBHNIC4WNdch-JsPJQ\nProduct photos: https://drive.google.com/drive/folders/1HQVqJwwAD0VvBa1n3ZxAC0vpicRYFn_Y",
     "status": "in_progress",
-    "rank": 3,
+    "rank": 2,
     "notes": "",
     "createdAt": "2026-11-18T14:53:43.010Z",
-    "updatedAt": "2026-12-01T11:15:00.303Z",
+    "updatedAt": "2026-12-04T08:54:02.731Z",
     "top": true,
     "topOrder": 2
   },
@@ -720,12 +720,12 @@
     "brief": "https://fasteastltd-my.sharepoint.com/:w:/g/personal/jannet_tabuldinova_gloria-jeans_com/IQA9N66CMWuhSqgMNQcol8RmAcP8MtTD6DWF8dhBnXhACYM?rtime=yHjB4DNG30g\nwe need to integrate all products (apparel, cosmetics, accessories,  home etc)",
     "assets": ":'-(",
     "status": "in_progress",
-    "rank": 2,
+    "rank": 1,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-11-19T14:28:06.311Z",
-    "updatedAt": "2026-12-01T11:14:54.521Z",
+    "updatedAt": "2026-12-04T08:54:02.715Z",
     "source": "brief-form"
   },
   {
@@ -842,12 +842,12 @@
     "deadline": "2026-12-01",
     "brief": "Concept: \"The giant gift.\" Following Dzera's rhode references, a model in a New Year dress sits on or hugs a giant clear Gloria Glow cube on a light studio background, with lots of space for text. Option B uses your forced-perspective ref instead: the model holds the balm right at the lens.\n\nModel: one of your 7 model sheets, included in every render.\nDress: the navy-red sequin mini (1412/1427), with the silver sequin mini (3653/3703) as backup.\nProduct: only the real packshot gets composited onto the giant cube; the \"GLORIA glow\" print is never generated.\nCopy:\nHeadline: «Купи платье из новогодней коллекции — и получи подарок!»\nSub-line: «Бальзам для губ Gloria Glow — 3 оттенка на выбор»\nHer disclaimer at the bottom, plus the GJ logo\nDeliverables: all 8 GJ banner sizes as lossless PNG, today.\nSteps: pick the model and dress, render the hero, do the GPT final pass, composite the balm, lay out the 8 sizes.",
     "assets": "",
-    "status": "in_progress",
-    "rank": 1,
+    "status": "done",
+    "rank": null,
     "notes": "",
     "createdAt": "2026-12-01T11:14:51.123Z",
-    "updatedAt": "2026-12-01T11:15:00.257Z",
-    "top": true,
-    "topOrder": 1
+    "updatedAt": "2026-12-04T08:54:02.700Z",
+    "top": false,
+    "topOrder": null
   }
 ]
