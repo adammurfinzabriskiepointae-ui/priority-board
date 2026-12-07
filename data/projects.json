@@ -577,12 +577,12 @@
     "brief": "link with outfits https://drive.google.com/drive/folders/1q2VvopWS8RhcG53XQghe0arPAT9JVEVE?usp=drive_link\nmoodboard: https://dropmefiles.com/KUEht\\",
     "assets": "",
     "status": "in_progress",
-    "rank": 3,
+    "rank": 4,
     "top": true,
     "topOrder": 3,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-07T07:21:40.899Z",
+    "updatedAt": "2026-12-07T08:47:27.839Z",
     "source": "brief-form"
   },
   {
@@ -598,10 +598,10 @@
     "brief": "Top line: a single brand guide that tells anyone producing imagery (photographers, stylists, retouchers, ecommerce, store anyone ) exactly how a shoot should look, so output is consistent across channels and needs fewer rounds of feedback.\n\nWhat goes into it\n\nBrand look: positioning, mood, keywords, and on-brand vs. off-brand examples\nVisual style: lighting, colour and grade, camera angles, composition\nPeople: casting, styling, posing, rules for kids and teens\nProduct and locations: how product is shown, plus sets, props and backdrops\nShot lists: required shots per use case (e-com, editorial, campaign, video, banners)\nPost-production: retouching level, export specs, file naming, delivery\nProcess: briefing template, approval stages, usage rights and legal\nAI imagery: where it’s allowed, perspective and camera rules, review checklist, labelling\n\nWhat to define first\n\nScope: which brands, markets and channels\nUsers: who will actually work from the guide\nFormat: short PDF, living page, or checklist pack\nReference images: 20-30 on-brand and off-brand examples\nOwnership: who writes it, signs it off, and keeps it updated\nSuccess measure: e.g. fewer reshoots, faster approvals",
     "assets": "",
     "status": "in_progress",
-    "rank": 4,
+    "rank": 5,
     "notes": "",
     "createdAt": "2026-11-10T08:53:51.180Z",
-    "updatedAt": "2026-12-07T07:21:40.920Z"
+    "updatedAt": "2026-12-07T08:47:27.863Z"
   },
   {
     "id": "bmwbwavony6e5j",
@@ -679,10 +679,10 @@
     "brief": "AI holiday cosmetics for Gloria Glow (10 SKUs). Client deck: \"AI holiday cosmetics fin\".\n\nDELIVERABLES\n• 02 Statics — one per product type (8): shiny silver/pink bg, drips, holiday party mood\n• 03 Grinch — 085 gold liner · video · needs IP OK\n• 04 Drip bottle — 131 bronze · video (2 shots) + static · READY TO START\n• 05 Santa climbers — 226 lip gloss ×5 · video\n• 06 Snow swap (Chanel ref) — 280 mascara ×3 · video + static\n• 07 Blue light (Dior ref) — 2 products TBC · video\n• 08 Tree cutout — 5 products · video\n• 09 Ornament — hero product TBC · video\n• 10 Illustrated animation — 083 / 085 / 226 / 084, baby goat end · video\n\nNEED FROM CLIENT\n• Final approver + feedback turnaround\n• Formats, video lengths, deadline\n• Slide 7: which 2 products · Slide 9: hero product · Statics: confirm 8 types + colours\n• GJ Glow logo (vector), 083 shade names, end-card / on-screen copy (EN/RU), music\n• Legal OK on Grinch + Dior / Chanel homages\n\nSTATUS (25 Nov)\n• 02 Statics: GPT Image 2.6 chosen. Lip gloss 226 explored in 3 directions (A glitter, B floating ribbon, C pour & drip) on the Figma \"Choose a direction\" panel. BD1 + BD2 drip shots added to client deck (slide 3). One shade per product picked and uploaded for the other 7. WAITING: client picks direction + background, then roll out to all 8.\n• 04, 06, 08: renders on board, waiting for client approval\n• 07 Blue light: BL1–BL6 + end cards EC1/EC2 on board, waiting for approval\n• Open with client: 05 end card, 07 stars, 10 text, 09 hero product\n• Casting: with Dzera (model shots wait for approved faces)\n\nDeadline 15 Dec is a placeholder — client deadline TBC.",
     "assets": "Figma board: https://www.figma.com/design/hivZRob3FvIEHDf7iNibfZ\nClient deck: https://docs.google.com/presentation/d/16FAO2MAWdSJeSKo-7t0QtCNtaaBHNIC4WNdch-JsPJQ\nProduct photos: https://drive.google.com/drive/folders/1HQVqJwwAD0VvBa1n3ZxAC0vpicRYFn_Y",
     "status": "in_progress",
-    "rank": 2,
+    "rank": 3,
     "notes": "",
     "createdAt": "2026-11-18T14:53:43.010Z",
-    "updatedAt": "2026-12-07T07:21:40.882Z",
+    "updatedAt": "2026-12-07T08:47:27.820Z",
     "top": true,
     "topOrder": 2
   },
@@ -720,12 +720,12 @@
     "brief": "https://fasteastltd-my.sharepoint.com/:w:/g/personal/jannet_tabuldinova_gloria-jeans_com/IQA9N66CMWuhSqgMNQcol8RmAcP8MtTD6DWF8dhBnXhACYM?rtime=yHjB4DNG30g\nwe need to integrate all products (apparel, cosmetics, accessories,  home etc)",
     "assets": ":'-(",
     "status": "in_progress",
-    "rank": 1,
+    "rank": 2,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-11-19T14:28:06.311Z",
-    "updatedAt": "2026-12-07T07:21:40.869Z",
+    "updatedAt": "2026-12-07T08:47:27.806Z",
     "source": "brief-form"
   },
   {
@@ -762,10 +762,10 @@
     "brief": "-",
     "assets": "",
     "status": "queued",
-    "rank": 5,
+    "rank": 6,
     "notes": "",
     "createdAt": "2026-11-25T11:30:45.178Z",
-    "updatedAt": "2026-12-07T07:21:40.942Z",
+    "updatedAt": "2026-12-07T08:47:27.894Z",
     "top": false,
     "topOrder": null
   },
@@ -875,10 +875,10 @@
     "name": "Adam Murfin",
     "email": "",
     "assets": "",
-    "status": "queued",
+    "status": "in_progress",
     "notes": "",
     "createdAt": "2026-12-07T08:46:05.026Z",
-    "updatedAt": "2026-12-07T08:46:05.026Z",
+    "updatedAt": "2026-12-07T08:47:27.776Z",
     "top": false,
     "topOrder": null,
     "id": "pmnu4cblo92imy",
@@ -888,7 +888,7 @@
     "usage": "App / app install promo (1st priority)",
     "spec": "3 sizes: 1500×1500, 1080×1920 (9:16), 1092×1639. Lossless PNG or JPG q100",
     "deadline": "2026-12-08",
-    "rank": 6,
+    "rank": 1,
     "brief": "PRIORITY 1. Banners with the GJ logo and the offer.\n\nProducts (New Year mini dresses):\n1. Красное многоярусное новогоднее платье мини, GDR031669-2, 2 999 ₽\n2. Чёрное новогоднее платье мини с бисером и пайетками, GDR031546-1, 3 199 ₽\n3. Чёрное новогоднее платье мини из велюра, GSO000885-1, 2 199 ₽\n\nOffer: -20% на первый заказ, промокод APP20.\n\nCopy (RU, proposed):\nHeadline: «−20% на первый заказ»\nSub-line: «Новогодние платья в приложении Gloria Jeans»\nPromo block: «Промокод APP20»\nCTA (optional): «Скачать приложение» / «В приложение»\nSmall print: terms and dates of the offer, plus erid if it runs as an ad (TBC from requester).\n\nLayout: model or models in the 3 dresses (one hero dress per banner, or a trio line-up), festive NY setting, GJ logo, offer and promo code as the main text. Promo code in a clear box so it reads at a glance.\nSizes: 1500×1500, 1080×1920, 1092×1639 (the 9:16 in the request is the same as 1080×1920). Keep text clear of the top and bottom ~250 px on 1080×1920 for story/app UI.\n\nOPEN: offer dates and legal small print; app store badges needed or not; one dress per banner or all three together.\n\nLinks:\nhttps://www.gloria-jeans.ru/product/GDR031669-2/Krasnoe-mnogoarusnoe-novogodnee-plate-mini?code=GDR031669F0002\nhttps://www.gloria-jeans.ru/product/GDR031546-1/Cernoe-novogodnee-plate-mini-s-biserom-i-pajetkami?code=GDR031546F0002\nhttps://www.gloria-jeans.ru/product/GSO000885-1/Cernoe-novogodnee-plate-mini-iz-velura?code=GSO000885F0002"
   },
   {
