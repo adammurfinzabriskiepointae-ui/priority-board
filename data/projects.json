@@ -862,13 +862,13 @@
     "deadline": "2026-12-19",
     "brief": "Soft, flowing iridescent colour gradients like the style reference (cube LED screen, orange/lilac blur), recoloured to brand palette: pastel sky blue, lilac, pink, cream, small mint/teal accents. Background only, no logo on any screen. Plan: AI keyframes → image-to-video loop → upscale → map to pixel maps.\n\nOPEN QUESTIONS (blocking):\n1. Reference video of the movement (speed, calm or dynamic): we only have a still.\n2. Palette hex codes or swatch: the example isn't attached.\n3. Sides A/C sit sideways in the file: which way are they rotated? Test pattern ideally.\n4. Should the image flow continuously A → B → C?\n5. Format, duration, deadline, and loop?\n\nSource deck: https://docs.google.com/presentation/d/19DLg5bi0l7dJstFS1TUcuuTwG9RgpjFfLuEJbP6Z-Gs\nLocal project: Desktop/2026.12.04-GJ KAZAN ARCHES",
     "assets": "https://docs.google.com/presentation/d/19DLg5bi0l7dJstFS1TUcuuTwG9RgpjFfLuEJbP6Z-Gs",
-    "status": "done",
+    "status": "archived",
     "rank": null,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-04T11:49:33.986Z",
-    "updatedAt": "2026-12-07T07:21:40.859Z",
+    "updatedAt": "2026-12-08T07:46:17.194Z",
     "source": "brief-form"
   },
   {
