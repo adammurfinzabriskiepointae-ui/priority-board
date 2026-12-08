@@ -842,11 +842,11 @@
     "deadline": "2026-12-01",
     "brief": "Concept: \"The giant gift.\" Following Dzera's rhode references, a model in a New Year dress sits on or hugs a giant clear Gloria Glow cube on a light studio background, with lots of space for text. Option B uses your forced-perspective ref instead: the model holds the balm right at the lens.\n\nModel: one of your 7 model sheets, included in every render.\nDress: the navy-red sequin mini (1412/1427), with the silver sequin mini (3653/3703) as backup.\nProduct: only the real packshot gets composited onto the giant cube; the \"GLORIA glow\" print is never generated.\nCopy:\nHeadline: «Купи платье из новогодней коллекции — и получи подарок!»\nSub-line: «Бальзам для губ Gloria Glow — 3 оттенка на выбор»\nHer disclaimer at the bottom, plus the GJ logo\nDeliverables: all 8 GJ banner sizes as lossless PNG, today.\nSteps: pick the model and dress, render the hero, do the GPT final pass, composite the balm, lay out the 8 sizes.",
     "assets": "",
-    "status": "done",
+    "status": "archived",
     "rank": null,
     "notes": "",
     "createdAt": "2026-12-01T11:14:51.123Z",
-    "updatedAt": "2026-12-04T08:54:02.700Z",
+    "updatedAt": "2026-12-08T07:46:13.340Z",
     "top": false,
     "topOrder": null
   },
