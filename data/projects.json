@@ -992,5 +992,23 @@
     "notes": "",
     "createdAt": "2026-12-08T12:24:58.000Z",
     "updatedAt": "2026-12-08T12:37:52.583Z"
+  },
+  {
+    "id": "pmxfvbch6jjz8g",
+    "title": "MENS STYLING AGENT BREAKDOWN",
+    "dept": "MENS",
+    "kind": "",
+    "usage": "",
+    "spec": "",
+    "name": "",
+    "email": "",
+    "deadline": "2026-12-31",
+    "brief": "--",
+    "assets": "",
+    "status": "queued",
+    "rank": 10,
+    "notes": "",
+    "createdAt": "2026-12-09T08:30:17.322Z",
+    "updatedAt": "2026-12-09T08:30:17.322Z"
   }
 ]
