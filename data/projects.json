@@ -577,12 +577,12 @@
     "brief": "link with outfits https://drive.google.com/drive/folders/1q2VvopWS8RhcG53XQghe0arPAT9JVEVE?usp=drive_link\nmoodboard: https://dropmefiles.com/KUEht\\",
     "assets": "",
     "status": "in_progress",
-    "rank": 5,
+    "rank": 4,
     "top": true,
     "topOrder": 3,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-08T12:37:52.720Z",
+    "updatedAt": "2026-12-09T10:59:09.003Z",
     "source": "brief-form"
   },
   {
@@ -598,10 +598,10 @@
     "brief": "Top line: a single brand guide that tells anyone producing imagery (photographers, stylists, retouchers, ecommerce, store anyone ) exactly how a shoot should look, so output is consistent across channels and needs fewer rounds of feedback.\n\nWhat goes into it\n\nBrand look: positioning, mood, keywords, and on-brand vs. off-brand examples\nVisual style: lighting, colour and grade, camera angles, composition\nPeople: casting, styling, posing, rules for kids and teens\nProduct and locations: how product is shown, plus sets, props and backdrops\nShot lists: required shots per use case (e-com, editorial, campaign, video, banners)\nPost-production: retouching level, export specs, file naming, delivery\nProcess: briefing template, approval stages, usage rights and legal\nAI imagery: where it’s allowed, perspective and camera rules, review checklist, labelling\n\nWhat to define first\n\nScope: which brands, markets and channels\nUsers: who will actually work from the guide\nFormat: short PDF, living page, or checklist pack\nReference images: 20-30 on-brand and off-brand examples\nOwnership: who writes it, signs it off, and keeps it updated\nSuccess measure: e.g. fewer reshoots, faster approvals",
     "assets": "",
     "status": "queued",
-    "rank": 8,
+    "rank": 7,
     "notes": "",
     "createdAt": "2026-11-10T08:53:51.180Z",
-    "updatedAt": "2026-12-08T12:37:52.793Z"
+    "updatedAt": "2026-12-09T10:59:09.071Z"
   },
   {
     "id": "bmwbwavony6e5j",
@@ -678,13 +678,13 @@
     "deadline": "2026-12-15",
     "brief": "AI holiday cosmetics for Gloria Glow (10 SKUs). Client deck: \"AI holiday cosmetics fin\".\n\nDELIVERABLES\n• 02 Statics — one per product type (8): shiny silver/pink bg, drips, holiday party mood\n• 03 Grinch — 085 gold liner · video · needs IP OK\n• 04 Drip bottle — 131 bronze · video (2 shots) + static · READY TO START\n• 05 Santa climbers — 226 lip gloss ×5 · video\n• 06 Snow swap (Chanel ref) — 280 mascara ×3 · video + static\n• 07 Blue light (Dior ref) — 2 products TBC · video\n• 08 Tree cutout — 5 products · video\n• 09 Ornament — hero product TBC · video\n• 10 Illustrated animation — 083 / 085 / 226 / 084, baby goat end · video\n\nNEED FROM CLIENT\n• Final approver + feedback turnaround\n• Formats, video lengths, deadline\n• Slide 7: which 2 products · Slide 9: hero product · Statics: confirm 8 types + colours\n• GJ Glow logo (vector), 083 shade names, end-card / on-screen copy (EN/RU), music\n• Legal OK on Grinch + Dior / Chanel homages\n\nSTATUS (25 Nov)\n• 02 Statics: GPT Image 2.6 chosen. Lip gloss 226 explored in 3 directions (A glitter, B floating ribbon, C pour & drip) on the Figma \"Choose a direction\" panel. BD1 + BD2 drip shots added to client deck (slide 3). One shade per product picked and uploaded for the other 7. WAITING: client picks direction + background, then roll out to all 8.\n• 04, 06, 08: renders on board, waiting for client approval\n• 07 Blue light: BL1–BL6 + end cards EC1/EC2 on board, waiting for approval\n• Open with client: 05 end card, 07 stars, 10 text, 09 hero product\n• Casting: with Dzera (model shots wait for approved faces)\n\nDeadline 15 Dec is a placeholder — client deadline TBC.",
     "assets": "Figma board: https://www.figma.com/design/hivZRob3FvIEHDf7iNibfZ\nClient deck: https://docs.google.com/presentation/d/16FAO2MAWdSJeSKo-7t0QtCNtaaBHNIC4WNdch-JsPJQ\nProduct photos: https://drive.google.com/drive/folders/1HQVqJwwAD0VvBa1n3ZxAC0vpicRYFn_Y",
-    "status": "in_progress",
-    "rank": 4,
+    "status": "done",
+    "rank": null,
     "notes": "",
     "createdAt": "2026-11-18T14:53:43.010Z",
-    "updatedAt": "2026-12-08T12:37:52.672Z",
-    "top": true,
-    "topOrder": 2
+    "updatedAt": "2026-12-09T10:59:08.971Z",
+    "top": false,
+    "topOrder": null
   },
   {
     "id": "bmwnn5mbiltge3",
@@ -762,10 +762,10 @@
     "brief": "-",
     "assets": "",
     "status": "queued",
-    "rank": 6,
+    "rank": 5,
     "notes": "",
     "createdAt": "2026-11-25T11:30:45.178Z",
-    "updatedAt": "2026-12-08T12:37:52.750Z",
+    "updatedAt": "2026-12-09T10:59:09.026Z",
     "top": false,
     "topOrder": null
   },
@@ -924,12 +924,12 @@
     "brief": "UPDATE AI ROAD MAP",
     "assets": "",
     "status": "queued",
-    "rank": 7,
+    "rank": 6,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-07T14:05:58.749Z",
-    "updatedAt": "2026-12-08T12:37:52.768Z",
+    "updatedAt": "2026-12-09T10:59:09.050Z",
     "source": "brief-form"
   },
   {
@@ -966,12 +966,12 @@
     "brief": "Adjustments to 2 presentations.",
     "assets": "",
     "status": "queued",
-    "rank": 9,
+    "rank": 8,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-08T12:23:12.000Z",
-    "updatedAt": "2026-12-08T12:37:52.820Z"
+    "updatedAt": "2026-12-09T10:59:09.101Z"
   },
   {
     "id": "bmka180xjry2r3",
@@ -1006,9 +1006,9 @@
     "brief": "--",
     "assets": "",
     "status": "queued",
-    "rank": 10,
+    "rank": 9,
     "notes": "",
     "createdAt": "2026-12-09T08:30:17.322Z",
-    "updatedAt": "2026-12-09T08:30:17.322Z"
+    "updatedAt": "2026-12-09T10:59:09.132Z"
   }
 ]
