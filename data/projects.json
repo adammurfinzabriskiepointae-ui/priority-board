@@ -577,12 +577,12 @@
     "brief": "link with outfits https://drive.google.com/drive/folders/1q2VvopWS8RhcG53XQghe0arPAT9JVEVE?usp=drive_link\nmoodboard: https://dropmefiles.com/KUEht\\",
     "assets": "",
     "status": "queued",
-    "rank": 9,
+    "rank": 8,
     "top": false,
     "topOrder": null,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-10T12:15:26.776Z",
+    "updatedAt": "2026-12-10T12:15:30.811Z",
     "source": "brief-form"
   },
   {
@@ -598,10 +598,10 @@
     "brief": "Top line: a single brand guide that tells anyone producing imagery (photographers, stylists, retouchers, ecommerce, store anyone ) exactly how a shoot should look, so output is consistent across channels and needs fewer rounds of feedback.\n\nWhat goes into it\n\nBrand look: positioning, mood, keywords, and on-brand vs. off-brand examples\nVisual style: lighting, colour and grade, camera angles, composition\nPeople: casting, styling, posing, rules for kids and teens\nProduct and locations: how product is shown, plus sets, props and backdrops\nShot lists: required shots per use case (e-com, editorial, campaign, video, banners)\nPost-production: retouching level, export specs, file naming, delivery\nProcess: briefing template, approval stages, usage rights and legal\nAI imagery: where it’s allowed, perspective and camera rules, review checklist, labelling\n\nWhat to define first\n\nScope: which brands, markets and channels\nUsers: who will actually work from the guide\nFormat: short PDF, living page, or checklist pack\nReference images: 20-30 on-brand and off-brand examples\nOwnership: who writes it, signs it off, and keeps it updated\nSuccess measure: e.g. fewer reshoots, faster approvals",
     "assets": "",
     "status": "queued",
-    "rank": 6,
+    "rank": 5,
     "notes": "",
     "createdAt": "2026-11-10T08:53:51.180Z",
-    "updatedAt": "2026-12-10T06:48:32.750Z"
+    "updatedAt": "2026-12-10T12:15:30.688Z"
   },
   {
     "id": "bmwbwavony6e5j",
@@ -720,12 +720,12 @@
     "brief": "https://fasteastltd-my.sharepoint.com/:w:/g/personal/jannet_tabuldinova_gloria-jeans_com/IQA9N66CMWuhSqgMNQcol8RmAcP8MtTD6DWF8dhBnXhACYM?rtime=yHjB4DNG30g\nwe need to integrate all products (apparel, cosmetics, accessories,  home etc)",
     "assets": ":'-(",
     "status": "queued",
-    "rank": 3,
+    "rank": 2,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-11-19T14:28:06.311Z",
-    "updatedAt": "2026-12-10T09:38:34.017Z",
+    "updatedAt": "2026-12-10T12:15:30.605Z",
     "source": "brief-form"
   },
   {
@@ -762,10 +762,10 @@
     "brief": "-",
     "assets": "",
     "status": "queued",
-    "rank": 4,
+    "rank": 3,
     "notes": "",
     "createdAt": "2026-11-25T11:30:45.178Z",
-    "updatedAt": "2026-12-10T06:48:32.691Z",
+    "updatedAt": "2026-12-10T12:15:30.629Z",
     "top": false,
     "topOrder": null
   },
@@ -924,12 +924,12 @@
     "brief": "UPDATE AI ROAD MAP",
     "assets": "",
     "status": "queued",
-    "rank": 5,
+    "rank": 4,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-07T14:05:58.749Z",
-    "updatedAt": "2026-12-10T06:48:32.718Z",
+    "updatedAt": "2026-12-10T12:15:30.656Z",
     "source": "brief-form"
   },
   {
@@ -966,12 +966,12 @@
     "brief": "Adjustments to 2 presentations.",
     "assets": "",
     "status": "queued",
-    "rank": 7,
+    "rank": 6,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-08T12:23:12.000Z",
-    "updatedAt": "2026-12-10T06:48:32.782Z"
+    "updatedAt": "2026-12-10T12:15:30.723Z"
   },
   {
     "id": "bmka180xjry2r3",
@@ -1006,10 +1006,10 @@
     "brief": "--",
     "assets": "",
     "status": "queued",
-    "rank": 8,
+    "rank": 7,
     "notes": "",
     "createdAt": "2026-12-09T08:30:17.322Z",
-    "updatedAt": "2026-12-10T06:48:32.818Z"
+    "updatedAt": "2026-12-10T12:15:30.763Z"
   },
   {
     "id": "pmxh54vznjc0k7",
@@ -1024,10 +1024,10 @@
     "brief": "--",
     "assets": "",
     "status": "in_progress",
-    "rank": 2,
+    "rank": 1,
     "notes": "",
     "createdAt": "2026-12-10T05:52:58.354Z",
-    "updatedAt": "2026-12-10T06:48:32.640Z",
+    "updatedAt": "2026-12-10T12:15:30.580Z",
     "top": true,
     "topOrder": 1
   },
@@ -1043,11 +1043,13 @@
     "deadline": "2026-12-10",
     "brief": "ADJUST BLACK FRIDAY BANNER",
     "assets": "",
-    "status": "in_progress",
-    "rank": 1,
+    "status": "done",
+    "rank": null,
     "notes": "",
     "createdAt": "2026-12-10T05:58:34.211Z",
-    "updatedAt": "2026-12-10T06:48:32.597Z"
+    "updatedAt": "2026-12-10T12:15:30.535Z",
+    "top": false,
+    "topOrder": null
   },
   {
     "id": "pmxhbkg29lbudk",
@@ -1062,9 +1064,9 @@
     "brief": "https://docs.google.com/presentation/d/1iCeMc_ty2m0vU_XIGa5d99DLluuHGzSGNTcawfPVCrU/edit?slide=id.p#slide=id.p",
     "assets": "",
     "status": "queued",
-    "rank": 10,
+    "rank": 9,
     "notes": "",
     "createdAt": "2026-12-10T08:53:01.904Z",
-    "updatedAt": "2026-12-10T12:15:26.809Z"
+    "updatedAt": "2026-12-10T12:15:30.863Z"
   }
 ]
