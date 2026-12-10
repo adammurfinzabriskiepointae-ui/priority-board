@@ -577,12 +577,12 @@
     "brief": "link with outfits https://drive.google.com/drive/folders/1q2VvopWS8RhcG53XQghe0arPAT9JVEVE?usp=drive_link\nmoodboard: https://dropmefiles.com/KUEht\\",
     "assets": "",
     "status": "queued",
-    "rank": 9,
+    "rank": 10,
     "top": false,
     "topOrder": null,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-10T05:56:53.708Z",
+    "updatedAt": "2026-12-10T05:58:46.024Z",
     "source": "brief-form"
   },
   {
@@ -1043,10 +1043,10 @@
     "deadline": "2026-12-10",
     "brief": "ADJUST BLACK FRIDAY BANNER",
     "assets": "",
-    "status": "in_progress",
-    "rank": 10,
+    "status": "queued",
+    "rank": 9,
     "notes": "",
     "createdAt": "2026-12-10T05:58:34.211Z",
-    "updatedAt": "2026-12-10T05:58:38.801Z"
+    "updatedAt": "2026-12-10T05:58:45.995Z"
   }
 ]
