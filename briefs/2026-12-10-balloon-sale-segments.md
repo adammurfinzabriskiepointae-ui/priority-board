@@ -32,7 +32,7 @@ Taken from the B-series NYE renders:
 - **Balloons:** glossy **black** latex, a mix of round balloons and five-point **stars**, some foil-shiny. Thin black curling ribbons hang down into the frame. Volume ranges from a single big bunch held overhead to a full pile on the floor.
 - **Light:** hard direct on-camera flash, slight vignette, crisp shadows on the wall behind. Late-night party snapshot, not a polished studio key light.
 - **Energy:** candid, mid-laugh, mid-movement, a bit of chaos. Nobody poses stiffly.
-- **Palette:** black and white, with colour only from the product and skin. No accent colour on the background. This matches the house monochrome rule.
+- **Palette:** black and white, with colour only from the product and skin (the pink fur on the kids' jacket and the red heart on the longsleeve). No accent colour on the background. This matches the house monochrome rule.
 - **Grade:** neutral to slightly warm skin, deep clean blacks, no beauty filter, real skin texture.
 - **In-render text:** none. No logo, no price, no lettering on the balloons. Everything is added in the edit.
 
@@ -41,7 +41,7 @@ Taken from the B-series NYE renders:
 ### 3.1 Kids: the jacket on balloons (no model)
 
 - **Idea:** the black insulated jacket floats up the frame, lifted by a bunch of black round and star balloons tied to its hanger hook. More balloons are piled on the floor below. It plays as "the price has flown down / the jacket is flying off".
-- **Product accuracy:** match the GOW005038-2 photos exactly for length, quilting pattern, hood, zip, pockets and trim. Use the 8 product photos on the page as references, plus a flat lay or packshot if one exists.
+- **Product accuracy:** match the GOW005038-2 photos exactly: black puffer with horizontal gathered quilting, short boxy cut, **bright pink faux-fur trim around the hood** (the only colour in the frame, so make it the pop), silver zip with a heart-shaped puller, cuffed balloon sleeves, toggle drawcord at the hem. Hide the inside label (it says GLORIA JEANS and would garble). Use the 8 product photos on the page as references, plus a flat lay or packshot if one exists.
 - **Size:** it is a small kids' size (92–122). Keep it in proportion to the balloons: the jacket should be about 2–3 balloons tall, not adult-coat sized.
 - **Shot list:** A) jacket centred, balloons above and around it (main); B) jacket slightly turned to a 3/4 view, more floor pile (alt).
 
@@ -50,14 +50,14 @@ Taken from the B-series NYE renders:
 - **Model:** young-looking adult woman (18+), new casting or an existing sheet. Her character/face sheet goes into **every** render and edit, with the prompt line "She is exactly the woman in Image N."
 - **Styling:** the milky fluffy hat with ears is the hero. Ties are done up in a bow (as on the product page) on one frame and left loose on the other. Dark outfit (black knit or a black puffer) so the white hat pops against the black balloons.
 - **Poses:** A) face and shoulders in a pile of black balloons, laughing, hugging one star balloon (main); B) walking, holding a bunch overhead, ties swinging (alt).
-- **Product accuracy:** fluffy pile texture, the shape and position of the ears, and the length of the ties must match GAS019798-1.
+- **Product accuracy:** a milky-white shaggy faux-fur bonnet that frames the face, with **long floppy bunny ears hanging down each side** and long fluffy ties reaching the chest. Match the pile texture, the ear length and the tie length to GAS019798-1.
 
 ### 3.3 Men: the oversized ripped longsleeve
 
 - **Model:** adult man, slim build (the shirt is cut for teens), relaxed street look. Same rule: his face sheet goes into every render.
-- **Styling:** the black oversized longsleeve is the hero: double sleeves, dropped shoulder, ripped hem. Black or washed-grey jeans. The print must be clearly visible and readable on the chest or back.
+- **Styling:** the black oversized longsleeve is the hero: boxy cut, dropped shoulder, wide layered double sleeves, plain back. Black or washed-grey jeans. The print must be clearly visible and readable on the chest or back.
 - **Poses:** A) sitting back in the balloon pile, one arm up holding ribbons, chest print to camera (main); B) standing, balloon bunch over one shoulder, half turned so the ripped hem shows (alt).
-- **Product accuracy:** copy the print from the product photos. If it contains any lettering, spell it out letter by letter in the prompt and check the render letter by letter. If the model garbles it, paste the print back in from the product photo in a retouch pass.
+- **Product accuracy:** the front print is a white tribal flame across the chest, a red anatomical heart, grey torn-photo collage panels, vertical number strips (1–31), vertical text N-O-V-E-M-B-E-R, and a ransom-note block reading J-U-S-T A-N O-R-D-I-N-A-R-Y / P-U-N-K W-H-O I-S L-O-O-K-I-N-G / F-O-R H-I-M-S-E-L-F. The left sleeve says H-A-R-D-C-O-R-E. This is too much lettering for the model to draw cleanly, so plan to **paste the print back in** from the flat lay (photo 06) in a retouch pass, and check it letter by letter.
 
 ## 4. Render plan
 
