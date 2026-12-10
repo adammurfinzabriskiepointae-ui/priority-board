@@ -1048,5 +1048,23 @@
     "notes": "",
     "createdAt": "2026-12-10T05:58:34.211Z",
     "updatedAt": "2026-12-10T06:48:32.597Z"
+  },
+  {
+    "id": "pmxhbkg29lbudk",
+    "title": "STORE SCREEN",
+    "dept": "MENS",
+    "kind": "",
+    "usage": "",
+    "spec": "",
+    "name": "",
+    "email": "",
+    "deadline": "2026-12-11",
+    "brief": "https://docs.google.com/presentation/d/1iCeMc_ty2m0vU_XIGa5d99DLluuHGzSGNTcawfPVCrU/edit?slide=id.p#slide=id.p",
+    "assets": "",
+    "status": "queued",
+    "rank": 11,
+    "notes": "",
+    "createdAt": "2026-12-10T08:53:01.904Z",
+    "updatedAt": "2026-12-10T08:53:01.904Z"
   }
 ]
