@@ -576,13 +576,13 @@
     "deadline": "2026-11-16",
     "brief": "link with outfits https://drive.google.com/drive/folders/1q2VvopWS8RhcG53XQghe0arPAT9JVEVE?usp=drive_link\nmoodboard: https://dropmefiles.com/KUEht\\",
     "assets": "",
-    "status": "archived",
-    "rank": null,
+    "status": "queued",
+    "rank": 9,
     "top": false,
     "topOrder": null,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-10T05:56:46.274Z",
+    "updatedAt": "2026-12-10T05:56:53.708Z",
     "source": "brief-form"
   },
   {
