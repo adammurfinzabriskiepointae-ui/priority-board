@@ -1063,11 +1063,13 @@
     "deadline": "2026-12-11",
     "brief": "https://docs.google.com/presentation/d/1iCeMc_ty2m0vU_XIGa5d99DLluuHGzSGNTcawfPVCrU/edit?slide=id.p#slide=id.p",
     "assets": "",
-    "status": "in_progress",
-    "rank": 9,
+    "status": "done",
+    "rank": null,
     "notes": "",
     "createdAt": "2026-12-10T08:53:01.904Z",
-    "updatedAt": "2026-12-10T12:18:47.639Z"
+    "updatedAt": "2026-12-10T14:48:01.364Z",
+    "top": false,
+    "topOrder": null
   },
   {
     "id": "pv69lz1bx4vw2",
@@ -1082,11 +1084,11 @@
     "brief": "https://github.com/adammurfinzabriskiepointae-ui/priority-board/blob/main/briefs/2026-12-10-balloon-sale-segments.md",
     "assets": "",
     "status": "in_progress",
-    "rank": 10,
+    "rank": 9,
     "top": false,
     "topOrder": null,
     "notes": "Same black-balloon look as NYE B-series. Kids: GOW005038-2 jacket 1 699 ₽ (−51%), no model. Teens: GAS019798-1 hat 799 ₽ (−47%). Men: BKT018697-1 longsleeve 799 ₽ (−60%, teen-boys item – confirm). Needs erid.",
     "createdAt": "2026-12-10T12:38:31.000Z",
-    "updatedAt": "2026-12-10T12:40:34.609Z"
+    "updatedAt": "2026-12-10T14:48:01.401Z"
   }
 ]
