@@ -946,11 +946,11 @@
     "assets": "https://www.gloria-jeans.ru/product/GBU000092-1/Cernyj-marker-stamp-so-zvezdami-Gloria-Glow and some tops ( https://www.gloria-jeans.ru/product/GFT000334-1/Lilovyj-ukorocennyj-top-iz-velura-s-kruzevom?code=GFT000334F0003 )",
     "status": "in_progress",
     "rank": 8,
-    "top": false,
-    "topOrder": null,
+    "top": true,
+    "topOrder": 2,
     "notes": "",
     "createdAt": "2026-12-08T08:29:03.810Z",
-    "updatedAt": "2026-12-10T05:56:38.013Z",
+    "updatedAt": "2026-12-10T05:57:06.373Z",
     "source": "brief-form"
   },
   {
