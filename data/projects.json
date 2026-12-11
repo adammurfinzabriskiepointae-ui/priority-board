@@ -577,12 +577,12 @@
     "brief": "link with outfits https://drive.google.com/drive/folders/1q2VvopWS8RhcG53XQghe0arPAT9JVEVE?usp=drive_link\nmoodboard: https://dropmefiles.com/KUEht\\",
     "assets": "",
     "status": "queued",
-    "rank": 5,
+    "rank": 6,
     "top": false,
     "topOrder": null,
     "notes": "8 outfits × 3 = 24 images.",
     "createdAt": "2026-11-10T07:23:02.312Z",
-    "updatedAt": "2026-12-11T06:21:06.736Z",
+    "updatedAt": "2026-12-11T11:51:41.069Z",
     "source": "brief-form"
   },
   {
@@ -720,12 +720,12 @@
     "brief": "https://fasteastltd-my.sharepoint.com/:w:/g/personal/jannet_tabuldinova_gloria-jeans_com/IQA9N66CMWuhSqgMNQcol8RmAcP8MtTD6DWF8dhBnXhACYM?rtime=yHjB4DNG30g\nwe need to integrate all products (apparel, cosmetics, accessories,  home etc)",
     "assets": ":'-(",
     "status": "in_progress",
-    "rank": 7,
+    "rank": 8,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-11-19T14:28:06.311Z",
-    "updatedAt": "2026-12-11T06:21:06.878Z",
+    "updatedAt": "2026-12-11T11:51:41.119Z",
     "source": "brief-form"
   },
   {
@@ -966,12 +966,12 @@
     "brief": "Adjustments to 2 presentations.",
     "assets": "",
     "status": "in_progress",
-    "rank": 6,
+    "rank": 7,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-08T12:23:12.000Z",
-    "updatedAt": "2026-12-11T06:21:06.826Z"
+    "updatedAt": "2026-12-11T11:51:41.096Z"
   },
   {
     "id": "bmka180xjry2r3",
@@ -1066,10 +1066,10 @@
     "brief": "https://docs.google.com/presentation/d/1iCeMc_ty2m0vU_XIGa5d99DLluuHGzSGNTcawfPVCrU/edit?slide=id.p#slide=id.p",
     "assets": "",
     "status": "in_progress",
-    "rank": 8,
+    "rank": 9,
     "notes": "",
     "createdAt": "2026-12-10T08:53:01.904Z",
-    "updatedAt": "2026-12-11T10:26:53.062Z",
+    "updatedAt": "2026-12-11T11:51:41.149Z",
     "top": false,
     "topOrder": null
   },
@@ -1106,12 +1106,12 @@
     "brief": "GOAL\n10 short menswear videos that feel like real UGC (handheld, phone-shot, natural) but with an editorial eye, so GJ menswear looks elevated and aspirational.\n\nLOOK: RUSSIAN MEN'S STYLE\nMoscow / St Petersburg streets, courtyards, metro, winter daylight. Slavic male models, confident and understated. Layered outerwear, knitwear, denim, smart-casual tailoring. Real GJ product only, matching the product refs.\n\nFORMAT\n- 15 s max each, hook in the first 2 s\n- 3-5 quick cuts or one continuous handheld take\n- Natural sound or trending audio\n- No rendered text or logos; GJ logo, CTA and end card added in the edit\n\n10 IDEAS (one per video)\n1. Mirror fit check, getting ready\n2. Street walk-by, friend's POV\n3. Detail close-ups: fabric, buttons, stitching\n4. One piece, 3 ways to wear it\n5. Morning coffee run in the coat\n6. Metro escalator ride\n7. Snowy courtyard, layering up\n8. Candid laugh, filmed by a friend\n9. Taxi exit into the evening\n10. Weekend browse: market or bookshop\n\nPROCESS (10x)\nBuild it as a repeatable pipeline: one cast model sheet, shot templates, a prompt recipe and an edit template, so each new drop can get 10 more videos fast.\n\nOPEN QUESTIONS\n- Which products / SKUs? (send shots via WeTransfer)\n- Confirm size: 9:16 only, or 4:5 too?\n- Paid use? Then erid + footnote needed.",
     "assets": "",
     "status": "queued",
-    "rank": 9,
+    "rank": 5,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-11T11:47:38.708Z",
-    "updatedAt": "2026-12-11T11:47:38.708Z",
+    "updatedAt": "2026-12-11T11:51:41.021Z",
     "source": "brief-form"
   }
 ]
