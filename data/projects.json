@@ -986,12 +986,12 @@
     "brief": "One image to replace the 3 current window photos at Entrance C. Will stay up for years, so AI model (no usage rights). Women only, basic denim from the website, colour and mood matched to the denim campaign.\n\nWaiting on: denim campaign refs, outfit pick, model choice, printer specs (bleed, DPI, format, seams).",
     "assets": "",
     "status": "in_progress",
-    "rank": 9,
+    "rank": 8,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-12-08T12:24:58.000Z",
-    "updatedAt": "2026-12-11T07:03:06.124Z"
+    "updatedAt": "2026-12-11T10:06:59.557Z"
   },
   {
     "id": "pmxfvbch6jjz8g",
@@ -1005,11 +1005,13 @@
     "deadline": "2026-12-31",
     "brief": "--",
     "assets": "",
-    "status": "in_progress",
-    "rank": 8,
+    "status": "done",
+    "rank": null,
     "notes": "",
     "createdAt": "2026-12-09T08:30:17.322Z",
-    "updatedAt": "2026-12-11T06:21:06.935Z"
+    "updatedAt": "2026-12-11T10:06:59.525Z",
+    "top": false,
+    "topOrder": null
   },
   {
     "id": "pmxh54vznjc0k7",
