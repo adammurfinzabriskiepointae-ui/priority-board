@@ -1092,5 +1092,26 @@
     "notes": "Same black-balloon look as NYE B-series. Kids: GOW005038-2 jacket 1 699 ₽ (−51%), no model. Teens: GAS019798-1 hat 799 ₽ (−47%). Men: BKT018697-1 longsleeve 799 ₽ (−60%, teen-boys item – confirm). Needs erid.",
     "createdAt": "2026-12-10T12:38:31.000Z",
     "updatedAt": "2026-12-10T14:48:05.291Z"
+  },
+  {
+    "id": "bmxix8uon2z9ax",
+    "title": "10 menswear UGC-style editorial videos, Russian men's style, 15 s max",
+    "dept": "MENS",
+    "kind": "VIDEO",
+    "usage": "Social: Reels, TikTok, VK Clips (organic, possibly paid)",
+    "spec": "10 videos, 9:16 1080 × 1920, max 15 s each, MP4 (size TBC; 4:5 1080 × 1350 cut-downs if needed)",
+    "name": "Adam Murfin",
+    "email": "adam.murfin@zpw.ae",
+    "deadline": "2026-12-18",
+    "brief": "GOAL\n10 short menswear videos that feel like real UGC (handheld, phone-shot, natural) but with an editorial eye, so GJ menswear looks elevated and aspirational.\n\nLOOK: RUSSIAN MEN'S STYLE\nMoscow / St Petersburg streets, courtyards, metro, winter daylight. Slavic male models, confident and understated. Layered outerwear, knitwear, denim, smart-casual tailoring. Real GJ product only, matching the product refs.\n\nFORMAT\n- 15 s max each, hook in the first 2 s\n- 3-5 quick cuts or one continuous handheld take\n- Natural sound or trending audio\n- No rendered text or logos; GJ logo, CTA and end card added in the edit\n\n10 IDEAS (one per video)\n1. Mirror fit check, getting ready\n2. Street walk-by, friend's POV\n3. Detail close-ups: fabric, buttons, stitching\n4. One piece, 3 ways to wear it\n5. Morning coffee run in the coat\n6. Metro escalator ride\n7. Snowy courtyard, layering up\n8. Candid laugh, filmed by a friend\n9. Taxi exit into the evening\n10. Weekend browse: market or bookshop\n\nPROCESS (10x)\nBuild it as a repeatable pipeline: one cast model sheet, shot templates, a prompt recipe and an edit template, so each new drop can get 10 more videos fast.\n\nOPEN QUESTIONS\n- Which products / SKUs? (send shots via WeTransfer)\n- Confirm size: 9:16 only, or 4:5 too?\n- Paid use? Then erid + footnote needed.",
+    "assets": "",
+    "status": "queued",
+    "rank": 9,
+    "top": false,
+    "topOrder": null,
+    "notes": "",
+    "createdAt": "2026-12-11T11:47:38.708Z",
+    "updatedAt": "2026-12-11T11:47:38.708Z",
+    "source": "brief-form"
   }
 ]
