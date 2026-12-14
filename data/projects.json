@@ -1113,5 +1113,23 @@
     "createdAt": "2026-12-11T11:47:38.708Z",
     "updatedAt": "2026-12-11T11:51:41.021Z",
     "source": "brief-form"
+  },
+  {
+    "id": "pmxn6x5vb5zbvi",
+    "title": "Dubai Catalog Production",
+    "dept": "OTHER",
+    "kind": "",
+    "usage": "",
+    "spec": "",
+    "name": "",
+    "email": "",
+    "deadline": "2027-02-28",
+    "brief": "Dubai catalog production. Must be finished by end of February 2027. Depends on budget approval for machines and staff.",
+    "assets": "",
+    "status": "queued",
+    "rank": 9,
+    "notes": "",
+    "createdAt": "2026-12-14T11:29:34.198Z",
+    "updatedAt": "2026-12-14T11:29:34.198Z"
   }
 ]
