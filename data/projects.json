@@ -1167,5 +1167,23 @@
     "notes": "",
     "createdAt": "2026-12-14T11:36:18.991Z",
     "updatedAt": "2026-12-14T11:36:18.991Z"
+  },
+  {
+    "id": "pmxn75vxjcd5af",
+    "title": "AI Build Out",
+    "dept": "OTHER",
+    "kind": "",
+    "usage": "",
+    "spec": "",
+    "name": "",
+    "email": "",
+    "deadline": "2027-02-28",
+    "brief": "AI build-out programme. Includes the AI Styling Agent, which has been handed over to the AI team.",
+    "assets": "",
+    "status": "queued",
+    "rank": 12,
+    "notes": "",
+    "createdAt": "2026-12-14T11:36:21.223Z",
+    "updatedAt": "2026-12-14T11:36:21.223Z"
   }
 ]
