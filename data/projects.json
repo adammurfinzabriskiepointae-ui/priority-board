@@ -1131,5 +1131,23 @@
     "notes": "",
     "createdAt": "2026-12-14T11:29:34.198Z",
     "updatedAt": "2026-12-14T11:29:34.198Z"
+  },
+  {
+    "id": "pmxn75iv05v0ct",
+    "title": "AI Styling Agent",
+    "dept": "OTHER",
+    "kind": "",
+    "usage": "",
+    "spec": "",
+    "name": "AI team",
+    "email": "",
+    "deadline": "2027-02-28",
+    "brief": "Part of AI Build Out. Handed over to the AI team.",
+    "assets": "",
+    "status": "queued",
+    "rank": 10,
+    "notes": "",
+    "createdAt": "2026-12-14T11:36:04.284Z",
+    "updatedAt": "2026-12-14T11:36:04.284Z"
   }
 ]
