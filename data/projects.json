@@ -1145,10 +1145,10 @@
     "brief": "Part of AI Build Out. Handed over to the AI team.",
     "assets": "",
     "status": "in_progress",
-    "rank": 6,
+    "rank": 7,
     "notes": "",
     "createdAt": "2026-12-14T11:36:04.284Z",
-    "updatedAt": "2026-12-15T13:11:52.434Z"
+    "updatedAt": "2026-12-16T07:01:50.534Z"
   },
   {
     "id": "pmxn75u7jsbvna",
@@ -1163,10 +1163,10 @@
     "brief": "Get budget approved for the machines and staff needed for Dubai catalog production. Needed before production can start.",
     "assets": "",
     "status": "in_progress",
-    "rank": 8,
+    "rank": 6,
     "notes": "",
     "createdAt": "2026-12-14T11:36:18.991Z",
-    "updatedAt": "2026-12-15T13:11:52.479Z"
+    "updatedAt": "2026-12-16T07:01:50.518Z"
   },
   {
     "id": "pmxn75vxjcd5af",
@@ -1181,9 +1181,9 @@
     "brief": "AI build-out programme. Includes the AI Styling Agent, which has been handed over to the AI team.",
     "assets": "",
     "status": "in_progress",
-    "rank": 7,
+    "rank": 8,
     "notes": "",
     "createdAt": "2026-12-14T11:36:21.223Z",
-    "updatedAt": "2026-12-15T13:11:52.455Z"
+    "updatedAt": "2026-12-16T07:01:50.547Z"
   }
 ]
