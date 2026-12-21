@@ -1106,10 +1106,10 @@
     "brief": "Dubai catalog production. Must be finished by end of February 2027. Depends on budget approval for machines and staff.",
     "assets": "",
     "status": "in_progress",
-    "rank": 6,
+    "rank": 5,
     "notes": "",
     "createdAt": "2026-12-14T11:29:34.198Z",
-    "updatedAt": "2026-12-21T06:04:16.687Z"
+    "updatedAt": "2026-12-21T06:04:58.568Z"
   },
   {
     "id": "pmxn75iv05v0ct",
@@ -1163,10 +1163,12 @@
     "deadline": "2027-02-28",
     "brief": "AI build-out programme. Includes the AI Styling Agent, which has been handed over to the AI team.",
     "assets": "",
-    "status": "in_progress",
-    "rank": 5,
+    "status": "done",
+    "rank": null,
     "notes": "",
     "createdAt": "2026-12-14T11:36:21.223Z",
-    "updatedAt": "2026-12-21T06:04:16.676Z"
+    "updatedAt": "2026-12-21T06:04:58.553Z",
+    "top": false,
+    "topOrder": null
   }
 ]
