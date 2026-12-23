@@ -1124,10 +1124,10 @@
     "brief": "Part of AI Build Out. Handed over to the AI team.",
     "assets": "",
     "status": "in_progress",
-    "rank": 5,
+    "rank": 4,
     "notes": "",
     "createdAt": "2026-12-14T11:36:04.284Z",
-    "updatedAt": "2026-12-23T06:55:33.261Z",
+    "updatedAt": "2026-12-23T08:18:37.763Z",
     "top": true,
     "topOrder": 2
   },
@@ -1201,10 +1201,12 @@
     "deadline": "",
     "brief": "Shifting colour gradients for the two entrance portals, same movement as the Kazan arches. Colours: pink, purple and a bit of orange (closer to pink). Started 23 Dec. Deadline and playback format to be confirmed.",
     "assets": "",
-    "status": "in_progress",
-    "rank": 4,
+    "status": "done",
+    "rank": null,
     "notes": "",
     "createdAt": "2026-12-23T06:54:40.000Z",
-    "updatedAt": "2026-12-23T06:55:33.194Z"
+    "updatedAt": "2026-12-23T08:18:37.722Z",
+    "top": false,
+    "topOrder": null
   }
 ]
