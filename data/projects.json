@@ -719,13 +719,13 @@
     "deadline": "2026-11-30",
     "brief": "https://fasteastltd-my.sharepoint.com/:w:/g/personal/jannet_tabuldinova_gloria-jeans_com/IQA9N66CMWuhSqgMNQcol8RmAcP8MtTD6DWF8dhBnXhACYM?rtime=yHjB4DNG30g\nwe need to integrate all products (apparel, cosmetics, accessories,  home etc)",
     "assets": ":'-(",
-    "status": "in_progress",
-    "rank": 2,
+    "status": "archived",
+    "rank": null,
     "top": false,
     "topOrder": null,
     "notes": "",
     "createdAt": "2026-11-19T14:28:06.311Z",
-    "updatedAt": "2026-12-21T06:05:27.153Z",
+    "updatedAt": "2026-12-23T06:55:22.224Z",
     "source": "brief-form"
   },
   {
@@ -1106,10 +1106,10 @@
     "brief": "Dubai catalog production. Must be finished by end of February 2027. Depends on budget approval for machines and staff.",
     "assets": "",
     "status": "in_progress",
-    "rank": 4,
+    "rank": 3,
     "notes": "",
     "createdAt": "2026-12-14T11:29:34.198Z",
-    "updatedAt": "2026-12-21T06:05:27.178Z"
+    "updatedAt": "2026-12-23T06:55:22.259Z"
   },
   {
     "id": "pmxn75iv05v0ct",
@@ -1124,10 +1124,10 @@
     "brief": "Part of AI Build Out. Handed over to the AI team.",
     "assets": "",
     "status": "in_progress",
-    "rank": 3,
+    "rank": 2,
     "notes": "",
     "createdAt": "2026-12-14T11:36:04.284Z",
-    "updatedAt": "2026-12-21T06:05:27.165Z",
+    "updatedAt": "2026-12-23T06:55:22.239Z",
     "top": true,
     "topOrder": 2
   },
@@ -1184,10 +1184,10 @@
     "brief": "Spring 27 campaign images, starting with boys: teens and kids. First renders are done and picks are under way. Deadline and final sizes to be confirmed.",
     "assets": "",
     "status": "in_progress",
-    "rank": 5,
+    "rank": 4,
     "notes": "",
     "createdAt": "2026-12-23T06:52:12.706Z",
-    "updatedAt": "2026-12-23T06:52:12.706Z"
+    "updatedAt": "2026-12-23T06:55:22.286Z"
   },
   {
     "id": "pmxarkhled1223",
@@ -1202,9 +1202,9 @@
     "brief": "Shifting colour gradients for the two entrance portals, same movement as the Kazan arches. Colours: pink, purple and a bit of orange (closer to pink). Started 23 Dec. Deadline and playback format to be confirmed.",
     "assets": "",
     "status": "in_progress",
-    "rank": 6,
+    "rank": 5,
     "notes": "",
     "createdAt": "2026-12-23T06:54:40.000Z",
-    "updatedAt": "2026-12-23T06:54:40.000Z"
+    "updatedAt": "2026-12-23T06:55:22.323Z"
   }
 ]
